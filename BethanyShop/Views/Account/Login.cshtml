@@ -1,0 +1,44 @@
+﻿@model LoginVM
+
+<div class="row">
+    <div class="col-md-6 col-md-offset-3">
+        <div class="well">
+            <h2>تسجيل الدخول</h2>
+            <p>يرجى إدخال بياناتك للوصول إلى حسابك في متجر الجزار .</p>
+
+            <form asp-action="Login" asp-controller="Account" method="post" role="form">
+
+                @* لعرض رسائل الخطأ العامة مثل (خطأ في الإيميل أو كلمة المرور) *@
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                <div class="form-group">
+                    <label asp-for="Email" class="control-label"></label>
+                    <input asp-for="Email" class="form-control" placeholder="example@mail.com" />
+                    <span asp-validation-for="Email" class="text-danger"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="Password" class="control-label"></label>
+                    <input asp-for="Password" type="password" class="form-control" />
+                    <span asp-validation-for="Password" class="text-danger"></span>
+                </div>
+
+                @* إذا كنت تريد إضافة خاصية "تذكرني" *@
+                <div class="form-group">
+                    <div class="checkbox">
+                        <label>
+                            <input asp-for="RememberMe" /> تذكرني على هذا الجهاز
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <input type="submit" class="btn btn-primary" value="دخول" />
+                    <a asp-action="Register" class="btn btn-default">إنشاء حساب جديد</a>
+                </div>
+
+            </form>
+        </div>
+    </div>
+</div>
+

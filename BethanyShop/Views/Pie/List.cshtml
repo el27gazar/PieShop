@@ -1,0 +1,52 @@
+﻿@model PieListVM
+
+<div class="row row-cols-1 row-cols-md-3 g-4">
+
+    @foreach (var pie in Model.Pies)
+    {
+        <div class="col">
+            
+            <div class="card pie-card">
+              <a asp-controller="Pie" asp-action="Details" asp-route-id="@pie.PieId" class="text-decoration-none">
+                <img src="@pie.ImageThumbnailUrl" class="card-img-top" alt="@pie.Name">
+                </a>
+                <div class="card-body pie-button">
+                    <h4 class="d-grid">
+                    </h4>
+
+                    <div class="d-flex justify-content-between mt-2">
+                        <h2 class="text-start">
+                            <a class="pie-link">@pie.Name</a>
+                        </h2>
+                        <h5 class="text-nowrap">
+                            @pie.Price.ToString("c")
+                        </h5>
+                    </div>
+                    <div>
+                        @if (pie.InStock)
+                        {
+                            <span class="badge bg-success">In Stock</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-danger">Out of Stock</span>
+                        }
+                    </div>
+                    <div name="addtocart">
+                        @if (pie.InStock)
+                        {
+                            <a asp-controller="Cart"
+                               asp-action="AddToCart"
+                               asp-route-id="@pie.PieId"
+                               class="btn btn-primary">
+                                Add to Cart
+                            </a>
+                        }
+                    </div>
+                </div>
+            </div>
+        
+        </div>
+    }
+
+</div>
