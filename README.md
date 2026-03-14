@@ -31,7 +31,7 @@ This project was built to master the core concepts of **ASP.NET Core MVC**, focu
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/YOUR_USERNAME/PieShop.git](https://github.com/YOUR_USERNAME/PieShop.git)
+    git clone [https://github.com/el27gazar/PieShop.git](https://github.com/el27gazar/PieShop.git)
     ```
 2.  **Update Database:**
     Open the Package Manager Console in Visual Studio and run:
