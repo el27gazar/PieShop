@@ -25,16 +25,7 @@ This project was built to master the core concepts of **ASP.NET Core MVC**, focu
 * **Frontend:** HTML5, CSS3, JavaScript, Bootstrap 5
 * **Patterns:** Repository Pattern & Dependency Injection
 
----
-
-## 📸 Screenshots
-*(Tip: Add your screenshot images here for better visual impact!)*
-
-| Home Page | Product Details | Custom Login |
-| :--- | :--- | :--- |
-| ![Home](screenshot1.png) | ![Details](screenshot2.png) | ![Login](screenshot3.png) |
-
----
+--
 
 ## 🏗️ How to Run Locally
 
@@ -63,5 +54,4 @@ During this project, I deepened my understanding of:
 
 ## 📧 Contact
 Let's connect! 
-- **LinkedIn:** [Your Profile Link Here]
-- **Email:** admin@gmail.com (Default Admin for testing)
+- **Gmail ** abnelgazar27@gmail.com 
